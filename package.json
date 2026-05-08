@@ -1,0 +1,23 @@
+{
+  "name": "mathengine",
+  "version": "1.0.0",
+  "description": "Industrial Mathematics Command Center - BIM 3.2 JKUAT Study Ecosystem",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jimgathoni/mathengine.com.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/jimgathoni/mathengine.com/issues"
+  },
+  "homepage": "https://github.com/jimgathoni/mathengine.com#readme",
+  "dependencies": {
+    "@vercel/speed-insights": "^2.0.0"
+  }
+}

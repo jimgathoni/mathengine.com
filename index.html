@@ -9,6 +9,30 @@
     <link rel="stylesheet" href="extra.css">
     <link rel="stylesheet" href="features4.css">
     <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Vercel Speed Insights -->
+    <script>
+        // Initialize Vercel Speed Insights queue
+        window.si = window.si || function() {
+            (window.siq = window.siq || []).push(arguments);
+        };
+        
+        // Inject Speed Insights script
+        (function() {
+            // Check if script already exists
+            if (document.querySelector('script[src*="speed-insights"]')) return;
+            
+            var script = document.createElement('script');
+            script.src = 'https://va.vercel-scripts.com/v1/speed-insights/script.js';
+            script.defer = true;
+            script.setAttribute('data-endpoint', '/_vercel/speed-insights/vitals');
+            
+            script.onerror = function() {
+                console.log('[Vercel Speed Insights] Failed to load. Please check if any content blockers are enabled.');
+            };
+            
+            document.head.appendChild(script);
+        })();
+    </script>
 </head>
 <body>
     <!-- Animated Math Background -->
@@ -1025,7 +1049,7 @@
                             </select>
                             <select id="pp-type" class="task-select" style="flex:1">
                                 <option value="cat">📝 CAT Paper</option>
-                                <option value="revision">📚 Revision Paper</option>
+                                <option value="revision">��� Revision Paper</option>
                                 <option value="exam">🎯 Past Exam</option>
                                 <option value="notes">📃 Course Notes</option>
                             </select>
